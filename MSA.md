@@ -1,6 +1,6 @@
 The program MSA calculates the diffraction of fast electrons in an atomic structure with the multislice algorithm [1]. The results can be complex-valued wave functions, STEM images, CBED patterns, or probe intensity distributions. The latter two can be calculated as function of probe position to simulate 4D-STEM type of imaging.
 
-The program is controlled via a parameter list provided in a text file and by calling options. 
+The program is controlled via a parameter list provided in a text file and by command-line options. Detailed descriptions of options are given in the file [`howto msa.txt`](https://github.com/ju-bar/drprobe_clt/blob/master/msa/msa%20howto.txt).
 
 ## Examples
 
