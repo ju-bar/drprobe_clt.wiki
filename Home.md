@@ -1,5 +1,10 @@
 # Dr. Probe command-line tools
 
-* [CELSLC](CELSLC)
-* msa
-* wavimg
+These software tools are meant to work as a chain for high-resolution STEM and TEM image simulations applying the multislice algorithm [1].
+
+[1] J.M. Cowley and A.F. Moodie, Acta Cryst. 10 (1957) p. 609-618, [https://doi.org/10.1107/S0365110X57002194](https://doi.org/10.1107/S0365110X57002194)
+
+1. [CELSLC](CELSLC) - generate object transmission functions of structure slices from an atomic structure model
+2. [MSA](MSA) - calculate STEM images, CBED patterns, 4D-STEM, or exit-plane wave functions for TEM image simulations
+3. [WAVIMG](WAVIMG) - calculate TEM images from exit-plane wave functions
+
