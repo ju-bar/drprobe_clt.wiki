@@ -1,6 +1,6 @@
 The program CELSLC is used to calculate object transmission functions aka. phase gratings from atomic structure models. Files describing the atomic structure and other parameters are specified as arguments upon calling. The output is organized in so-called slice files, which are input for multislice calculations with the program MSA or the Dr. Probe GUI.
 
-The program is fully controlled by command-line options. Detailed descriptions are given in the file ['celslc howto.txt`](https://github.com/ju-bar/drprobe_clt/blob/master/celslc/celslc%20howto.txt)
+The program is fully controlled by command-line options. Detailed descriptions are given in the file [`celslc howto.txt`](https://github.com/ju-bar/drprobe_clt/blob/master/celslc/celslc%20howto.txt)
 
 In order to calculate the elastic forward scattering of the incident electron by the electrostatic potential of the atomic structure, the crystal potential is projected to planes from very thin volume slices in the multislice approach. The elastic scattering potentials are calculated using the parameterization of Weickenmeier and Kohl [1] or Waasmaier and Kirfel [2]. CELSLC allows you also to use alternative atomic form factors. Please contact the developer if you are interested.
 
