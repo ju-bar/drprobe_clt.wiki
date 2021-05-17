@@ -11,6 +11,26 @@ Two different options are provided to apply absorptive potentials:
 * Absorptive potentials according to Weickenmeier and Kohl [1] or Hall and Hirsch [3] describing the loss of electrons in the elastic channel. The option is available when applying Debye-Waller factors.
 * Constant user defined absorption parameter, as proposed by Hashimoto, Howie, and Whelan [4] describing a loss of electrons relative to the scattering strength of an atom. Typical values are on the range from 0.01 to 0.20.
 
+
+## Examples
+
+### Multiple phonon configurations of periodic SrTiO3 [001] for HAADF-STEM image simulations
+
+50 frozen-lattice variants are calculated for each of 2 structure slices on a 480 x 480 grid for 300 keV. The input structure model consists of 3 x 3 unit cells. The output phase gratings will be stored in the files STO001-300kV_001.sli and STO001-300kV_002.sli.
+
+`celslc -cel STO_001_3x3.cel -slc STO001-300kV -nx 480 -ny 480 -nz 2 -nv 50 -fl -ht 300`
+
+
+### Periodic SrTiO3 [110] for high-resolution TEM image simulations
+
+Phase gratings are calculated of 4 structure slices are calculated on a 108 x 80 grid for 300 keV electrons with Debye-Waller factors and absorptive form factors. The input structure model consists of 2 SrTiO3 unit cells in [110] orientation. The output phase gratings will be stored in the files STO110-300kV_001.sli, ..., STO110-300kV_004.sli.
+
+`celslc -cel STO_110_2UC.cel -slc STO110-300kV -nx 108 -ny 80 -nz 4 -dwf -abs -ht 300`
+
+
+## Reference
+
+
 [1] A. Weickenmeier, H. Kohl, Acta Cryst. A47 (1991) p. 590-597, [https://doi.org/10.1107/S0108767391004804](https://doi.org/10.1107/S0108767391004804)
 
 [2] D. Waasmaier, A. Kirfel, Acta Cryst. A51 (1995) p. 416-431, [https://doi.org/10.1107/S0108767394013292](https://doi.org/10.1107/S0108767394013292)
@@ -18,18 +38,3 @@ Two different options are provided to apply absorptive potentials:
 [3] C.R. Hall, P.B. Hirsch, Proc. R. Soc. Lond. A 286 (1957) 158–177, [https://doi.org/10.1098/rspa.1965.0136](https://doi.org/10.1098/rspa.1965.0136)
 
 [4] H. Hashimoto, A. Howie, M.J. Whelan, Proc. R. Soc. Lond. A 269 (1962) p. 80-103, [https://doi.org/10.1098/rspa.1962.0164](https://doi.org/10.1098/rspa.1962.0164)
-
-
-### Example: Frozen-lattice variants of periodic SrTiO3 [001] for HAADF-STEM image simulations
-
-50 frozen-lattice variants are calculated for each of 2 structure slices on a 480 x 480 grid for 300 keV. The input structure model consists of 3 x 3 unit cells. The output phase gratings will be stored in the files STO001-300kV_001.sli and STO001-300kV_002.sli.
-
-`celslc -cel STO_001_3x3.cel -slc STO001-300kV -nx 480 -ny 480 -nz 2 -nv 50 -fl -ht 300`
-
-### Example: Periodic SrTiO3 [110] for high-resolution TEM image simulations
-
-Phase gratings are calculated of 4 structure slices are calculated on a 108 x 80 grid for 300 keV electrons with Debye-Waller factors and absorptive form factors. The input structure model consists of 2 SrTiO3 unit cells in [110] orientation. The output phase gratings will be stored in the files STO110-300kV_001.sli, ..., STO110-300kV_004.sli.
-
-`celslc -cel STO_110_2UC.cel -slc STO110-300kV -nx 108 -ny 80 -nz 4 -dwf -abs -ht 300`
-
- 
