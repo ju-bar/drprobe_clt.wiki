@@ -28,4 +28,12 @@ The approach of sequential scattering and propagation can be implemented in an e
 
 MSA supports the calculation of thermal diffuse scattering as well as calculations within the elastic channel using absorptive potentials. Phonon configurations of the scattering potentials are expected to be pre-calculated e.g. by the program [CELSLC](CELSLC) or the [Dr. Probe GUI](https://er-c.org/barthel/drprobe) and are stored in input slice files. During the calculation of the electron propagation through a specimen, MSA selects and applies a random phonon configuration of each slice. By this way, each single multislice calculation, e.g. for each STEM image pixel, is effectively calculated with an individual phonon configuration of the whole sample. Repeated calculations can be used to achieve convergence of this Monte-Carlo scheme.
 
+## Incoherent STEM and coherent TEM
+
+Calculations for STEM and TEM differ by the shape of the incident wave function and by the way how the electron wave function obtained at the exit-plane of the sample is transferred into an image intensity distribution.
+
+For STEM image calculations, the incident electron wave function is converging into a focused probe and scanned over the sample. For each probe position, the wave function below the sample is analyzed in diffraction space, where the absolute square is integrated for given detector areas, generating STEM images. This means that MSA can be used in its default STEM mode to calculate STEM images, CBED and even scanned CBED (aka. 4D-STEM) data sets.
+
+For TEM image calculations (option /ctem), the incident electron wave is approximated by a plane wave and the electron wave below the sample is passed further through imaging optics towards a detector where the absolute square is taken in real space. In the TEM case, MSA can be used to calculate the electron wave function below the sample (exit-plane wave function). The calculation of TEM images including the application of wave aberrations, partial coherence and incoherent contrast dampening effects is performed by the program [WAVIMG](WAVIMG). 
+
 [1] J.M. Cowley and A.F. Moodie, Acta Cryst. 10 (1957) p. 609-618, [https://doi.org/10.1107/S0365110X57002194](https://doi.org/10.1107/S0365110X57002194)
