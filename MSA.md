@@ -36,4 +36,7 @@ For STEM image calculations, the incident electron wave function is converging i
 
 For TEM image calculations (option /ctem), the incident electron wave is approximated by a plane wave and the electron wave below the sample is passed further through imaging optics towards a detector where the absolute square is taken in real space. In the TEM case, MSA can be used to calculate the electron wave function below the sample (exit-plane wave function). The calculation of TEM images including the application of wave aberrations, partial coherence and incoherent contrast dampening effects is performed by the program [WAVIMG](WAVIMG). 
 
+
+## References
+
 [1] J.M. Cowley and A.F. Moodie, Acta Cryst. 10 (1957) p. 609-618, [https://doi.org/10.1107/S0365110X57002194](https://doi.org/10.1107/S0365110X57002194)
