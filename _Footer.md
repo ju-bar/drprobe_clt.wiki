@@ -1,1 +1,1 @@
-Dr. Probe - command-line tools
+[Wiki of the Dr. Probe - command-line tools](https://github.com/ju-bar/drprobe_clt/wiki)
