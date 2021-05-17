@@ -1,5 +1,5 @@
 # Dr. Probe command-line tools
 
-* celslc
+* [CELSLC](CELSLC)
 * msa
 * wavimg
