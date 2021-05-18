@@ -4,7 +4,7 @@ The program is fully controlled by command-line options. Detailed descriptions a
 
 In order to calculate the elastic forward scattering of the incident electron by the electrostatic potential of the atomic structure, the crystal potential is projected to planes from very thin volume slices in the multislice approach. The elastic scattering potentials are calculated using the parameterization of Weickenmeier and Kohl [1] or Waasmaier and Kirfel [2]. CELSLC allows you also to use alternative atomic form factors. Please contact the developer if you are interested.
 
-Projected potentials of each structure slice are transformed to phase gratings describing the phase shift of the probing electron wave function caused by the screened Coulomb potentials of the atomic core charges. Thermal vibration models using the frozen-lattice approach or Debye-Waller factors are implemented.
+Projected potentials of each structure slice are transformed to phase gratings describing the phase shift of the probing electron wave function caused by the screened Coulomb potentials of the atomic core charges. The program supports the calculation of phase gratings with different atomic configurations to model effects of thermal vibrations or to apply Debye-Waller factors and absorptive potentials to account for the effect of phonon excitations on elastic electron scattering.
 
 Two different options are provided to apply absorptive potentials:
 
@@ -14,9 +14,9 @@ Two different options are provided to apply absorptive potentials:
 
 ## Examples
 
-### Multiple phonon configurations of periodic SrTiO3 [001] for HAADF-STEM image simulations
+### Multiple atomic configurations of periodic SrTiO3 [001] for HAADF-STEM image simulations
 
-50 frozen-lattice variants are calculated for each of 2 structure slices on a 480 x 480 grid for 300 keV. The input structure model consists of 3 x 3 unit cells. The output phase gratings will be stored in the files STO001-300kV_001.sli and STO001-300kV_002.sli.
+50 structure variants are calculated for each of 2 structure slices on a 480 x 480 grid for 300 keV. The input structure model consists of 3 x 3 unit cells. The output phase gratings will be stored in the files STO001-300kV_001.sli and STO001-300kV_002.sli.
 
 `celslc -cel STO_001_3x3.cel -slc STO001-300kV -nx 480 -ny 480 -nz 2 -nv 50 -fl -ht 300`
 
